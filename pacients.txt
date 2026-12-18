@@ -1,0 +1,14 @@
+CARDIOLOGIA;Josep Ferrer;50;false;22
+GINECOLOGIA;Maria Garcia;30;false;false;true
+TRAUMATOLOGIA;Antoni Roig;66;true;braç esquerre
+ALTRES;Laia Puig;17;true;febre i mal de cap
+CARDIOLOGIA;Carme Vidal;81;true;47
+GINECOLOGIA;Anna Soler;28;false;true;false
+GINECOLOGIA;Júlia Font;34;true;true;true
+TRAUMATOLOGIA;Pere Mas;23;false;turmell dret
+TRAUMATOLOGIA;Marta Rius;59;false;esquena
+CARDIOLOGIA;Ramon Coll;72;false;10
+ALTRES;Oriol Sans;46;false;dolor abdominal
+ALTRES;Núria Batlle;8;true;vòmits
+CARDIOLOGIA;Enric Pons;63;true;65
+GINECOLOGIA;Sara Miró;39;false;false;false
