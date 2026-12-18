@@ -9,8 +9,8 @@ import excepcions.SalaPlenaException;
  * Llista de pacients de la sala d'espera d'urgències (taula + nElem, sense
  * ArrayList).
  *
- * @author Nom1 Cognom1
- * @author Nom2 Cognom2
+ * @author Adria Peig
+ * @author Arnau Vila
  */
 public class LlistaPacients implements Serializable {
 

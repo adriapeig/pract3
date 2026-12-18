@@ -3,8 +3,8 @@ package dades;
 /**
  * Pacient de traumatologia. No suma punts extra al grau.
  *
- * @author Nom1 Cognom1
- * @author Nom2 Cognom2
+ * @author Adria Peig
+ * @author Arnau Vila
  */
 public class PacientTraumatologia extends Pacient {
 

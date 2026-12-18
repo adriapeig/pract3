@@ -25,8 +25,8 @@ import excepcions.SalaPlenaException;
  * Programa principal de la sala d'espera d'urgències. Només s'ocupa del menú
  * i de l'entrada/sortida de dades; la feina la fa la llista de pacients.
  *
- * @author Nom1 Cognom1
- * @author Nom2 Cognom2
+ * @author Adria Peig
+ * @author Arnau Vila
  */
 public class Main {
 

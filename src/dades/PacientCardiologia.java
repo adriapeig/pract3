@@ -3,8 +3,8 @@ package dades;
 /**
  * Pacient de cardiologia: +0.1 per cada 5 minuts des de l'inici dels símptomes.
  *
- * @author Nom1 Cognom1
- * @author Nom2 Cognom2
+ * @author Adria Peig
+ * @author Arnau Vila
  */
 public class PacientCardiologia extends Pacient {
 

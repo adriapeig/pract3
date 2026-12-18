@@ -5,8 +5,8 @@ import java.io.Serializable;
 /**
  * Pacient de la sala d'urgències. Classe pare de les quatre especialitats.
  *
- * @author Nom1 Cognom1
- * @author Nom2 Cognom2
+ * @author Adria Peig
+ * @author Arnau Vila
  */
 public abstract class Pacient implements Serializable {
 

@@ -3,8 +3,8 @@ package excepcions;
 /**
  * Es llança quan no hi ha cap pacient amb el codi buscat.
  *
- * @author Nom1 Cognom1
- * @author Nom2 Cognom2
+ * @author Adria Peig
+ * @author Arnau Vila
  */
 public class PacientNoTrobatException extends Exception {
 

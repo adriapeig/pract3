@@ -4,8 +4,8 @@ package dades;
  * Pacient de ginecologia: +0.3 si és el primer fill i +0.5 si té diabetis
  * gestacional.
  *
- * @author Nom1 Cognom1
- * @author Nom2 Cognom2
+ * @author Adria Peig
+ * @author Arnau Vila
  */
 public class PacientGinecologia extends Pacient {
 
